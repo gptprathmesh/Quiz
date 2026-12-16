@@ -1,4 +1,4 @@
-# 🧠 Quiz App
+# 🧠 Quiz App - Going on Project, Don't Judge RN
 
 An interactive quiz app built with **React**: timed questions, instant feedback, score tracking and a full answer review at the end.
 
