@@ -1,10 +1,10 @@
-# 🧠 Quiz App - Going on Project, Don't Judge RN
+# 🧠 Crivial - A Quiz App (onGoing)
 
 An interactive quiz app built with **React**: timed questions, instant feedback, score tracking and a full answer review at the end.
 
-🔗 **Live demo:** [your-app.vercel.app](https://your-app.vercel.app)
+🔗 **Live demo:** [crivial.vercel.app](https://crivial.vercel.app)
 
-![Quiz App Screenshot](./screenshots/home.png)
+![Quiz App Screenshot](https://i.ibb.co/TDFr1DYL/Screenshot-From-2026-12-20-02-33-33.png)
 
 ---
 
@@ -26,9 +26,9 @@ An interactive quiz app built with **React**: timed questions, instant feedback,
 
 ## 📸 Screenshots
 
-| Start Screen | Question | Results |
-| --- | --- | --- |
-| ![Start](./screenshots/start.png) | ![Question](./screenshots/question.png) | ![Results](./screenshots/results.png) |
+| Start Screen                                                                | Question                                                                       | Results                                                                      |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| ![Start](https://i.ibb.co/cKvgDnRL/Screenshot-From-2026-12-20-02-38-25.png) | ![Question](https://i.ibb.co/TDFr1DYL/Screenshot-From-2026-12-20-02-33-33.png) | ![Results](https://i.ibb.co/cpvHWjb/Screenshot-From-2026-12-20-02-38-13.png) |
 
 ---
 
