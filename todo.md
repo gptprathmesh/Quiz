@@ -1,12 +1,12 @@
 # Quiz App Roadmap (React + JS)
 
 ## Level 1: MVP (core React)
-- [ ] Set up project (Vite + React) and push to GitHub
-- [ ] Start screen with title and Start button
-- [ ] Questions stored in an array of objects (question, options, answer)
-- [ ] Show one question at a time with 4 options
-- [ ] Instant right/wrong feedback (green/red highlight)
-- [ ] Next button locked until an answer is picked
+- [-] Set up project (Vite + React) and push to GitHub
+- [-] Start screen with title and Start button
+- [-] Questions stored in an array of objects (question, options, answer)
+- [-] Show one question at a time with 4 options
+- [-] Instant right/wrong feedback (green/red highlight)
+- [-] Next button locked until an answer is picked
 - [ ] Score tracking
 - [ ] Progress indicator ("Question 3 of 10")
 - [ ] Results screen with final score
