@@ -7,12 +7,12 @@
 - [-] Show one question at a time with 4 options
 - [-] Instant right/wrong feedback (green/red highlight)
 - [-] Next button locked until an answer is picked
-- [ ] Score tracking
-- [ ] Progress indicator ("Question 3 of 10")
-- [ ] Results screen with final score
-- [ ] Restart button
-- [ ] Centered card layout, progress bar, mobile responsive
-- [ ] Split into components: StartScreen, Question, Option, ProgressBar, ResultScreen
+- [-] Score tracking
+- [-] Progress indicator ("Question 3 of 10")
+- [-] Results screen with final score
+- [-] Restart button
+- [-] Centered card layout, progress bar, mobile responsive
+- [-] Split into components: StartScreen, Question, Option, ProgressBar, ResultScreen
 
 ## Level 2: Make it feel like a real app
 - [ ] Timer per question (useTimer custom hook)

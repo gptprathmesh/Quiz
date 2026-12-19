@@ -4,6 +4,13 @@ import { StartScreen, QuizScreen, ResultScreen } from './components'
 
 function App() {
   const [status, setStatus] = useState("start");
+  const [finalScore, setFinalScore] = useState(0);
+  const [quizKey, setQuizKey] = useState(0);
+
+  function handleQuizFinish(score) {
+    setFinalScore(score);
+    setStatus("result");
+  }
 
   const questions = [
     {
@@ -82,11 +89,16 @@ function App() {
     setStatus("quiz");
   }
 
+  function restartQuiz() {
+    setStatus("start");
+    setFinalScore(0);
+  }
+
   return (
     <div className='bg-black w-full h-screen flex flex-wrap items-center justify-center'>
       {status == "start" && <StartScreen username="Prathmesh" onStartQuiz={startQuiz} />}
-      {status == "quiz" && <QuizScreen data={questions} />}
-      {status == "result" && <ResultScreen />}
+      {status == "quiz" && <QuizScreen data={questions} onFinish={handleQuizFinish} key={quizKey}/>}
+      {status == "result" && <ResultScreen score={finalScore} onRestartQuiz={restartQuiz}/>}
     </div>
   );
 }
